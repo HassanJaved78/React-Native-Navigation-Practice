@@ -73,3 +73,17 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+
+*.log
+node_modules/
+.git/
+.DS_Store
+*.zip
+*.dmg
+.env
+/build
+/ios/build
+/android/app/build
+/dist
+/dist/build/ios
